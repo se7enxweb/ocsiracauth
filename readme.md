@@ -8,3 +8,4 @@
 | 20     | La classe non contiene un attributo di tipo `ezuser`                                      |
 | 30     | La richiesta non contiene le variabili mappate in `UserLogin`, `UserEmail` o `FiscalCode` |
 
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
